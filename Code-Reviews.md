@@ -8,3 +8,5 @@
 
 1. A diff showing a new `using` directive at the top of a file suggests a class has just taken on a new responsibility, perhaps one that should be handled by an injected dependency, instead. (SRP, IoC)
 2. An excessive number of `using` directives in one file suggests a class that is doing too much. (SRP)
+
+Edit by PBL
